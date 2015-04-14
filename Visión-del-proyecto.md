@@ -5,7 +5,7 @@ Este proyecto busca crear una clase fácil y sencilla para las tesis del ITAM en
 #### Uso: (futuro)
 Con los archivos cls, podemos iniciar un archivo tex con el siguiente encabezado
 
-    \documentclass{tesis}
+    \documentclass{tesisITAM}
     
     \title{Una Tesis}
     \author{Juan Perez}
